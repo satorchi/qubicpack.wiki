@@ -34,15 +34,6 @@ following:
 
 More detailed help is available at https://github.com/satorchi/qubicpack/wiki
 
-QubicPack is installed on the computer in the Millimetre Lab at APC.
-The machine is called LaboMM.  As of this writing, the machine has IP
-address: 134.158.187.56.  This machine is accessible remotely, and
-QUBIC can be controlled by making an ssh connection to LaboMM and
-running your QubicPack python scripts.  Any machine within the APC
-network can run pystudio and QubicPack to communicate with the Local
-Control Computer.  QubicPack can also be used offline to work with
-data previously saved.
-
 A QubicPack object (called "go" in the example above) has a number of
 methods and internal variables which are required to run measurements.
 Once you create a QubicPack object, the parameters will have their

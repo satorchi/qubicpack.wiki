@@ -20,7 +20,7 @@ make the list of bias voltages used during the I-V curve measurement.  Optional 
 ### get_iv_data()
 run an I-V measurement
 
-see also the wrapper script run_iv.py in the [example scripts](https://github.com/satorchi/pystudio/tree/master/scripts)
+see also the wrapper script run_iv.py in the [example scripts](https://github.com/satorchi/qubicpack/tree/master/scripts)
 
 ### plot_asd(TES=1,tinteg=None,ntimelines=10)
 take timeline data continuously and calculate the Amplitude Spectral Density.

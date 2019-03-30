@@ -32,7 +32,7 @@ following:
     >>> go.read_fits('QUBIC_TES_20170804T134238UTC.fits')
     >>> go.plot_iv(70)
 
-More detailed help is available at https://github.com/satorchi/pystudio/wiki
+More detailed help is available at https://github.com/satorchi/qubicpack/wiki
 
 QubicPack is installed on the computer in the Millimetre Lab at APC.
 The machine is called LaboMM.  As of this writing, the machine has IP

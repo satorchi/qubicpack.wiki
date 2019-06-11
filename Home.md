@@ -26,7 +26,7 @@ you have access to a number of built in methods to plot data, perform
 some analysis, and extract data for use in your own scripts.  Choose a
 category on the right for more details.  In particular, look at:
 
-* [Data-Plotting](Data Plotting)
+* [Data Plotting](Data-Plotting)
 
 
 

@@ -1,3 +1,9 @@
+Please note that *Assignment Methods* are intended for use when
+piloting an experiment using
+[https://github.com/satorchi/pystudio/wiki](PyStudio).  In general,
+you do not need any of these methods for Data Plotting and Data
+Analysis.
+
 Assignment methods are intended to assign valid values to various
 parameters.  It's good practice to use these methods rather than
 assigning through a back-door (knowing that Python does not have

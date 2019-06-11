@@ -10,14 +10,38 @@ authors:
 - and other members of the QUBIC team
 
 
-QubicPack is implemented as a python class with a number of methods.
-It is intended to be used with your favourite python environment, such
-as ipython or Jupyter.  A simple example of a qubicpack program is the
+QubicPack is a package to read QUBIC data saved by QubicStudio which
+is the software which pilots the QUBIC instrument.  QubicPack is
+implemented as a python class with a number of methods.  It is
+intended to be used with your favourite python environment, such as
+ipython or Jupyter.  A simple example of a qubicpack program is the
 following:
+
+    >>> from qubicpack.qubicfp import qubicfp
+    >>> a = qubicfp()
+    >>> a.read_qubicstudio_dataset('/path/to/dataset/')
+
+The above three lines will read a QubicStudio dataset.  Afterwards,
+you have access to a number of built in methods to plot data, perform
+some analysis, and extract data for use in your own scripts.  Choose a
+category on the right for more details.  In particular, look at:
+
+* [Data-Plotting](Data Plotting)
+
+
+
+QubicPack for running experiments in the Millimetre Lab
+-------------------------------------------------------
+
+QubicPack was originally developed as an add-on to
+[https://github.com/satorchi/pystudio/wiki](PyStudio by Pierre Chanial) which is a
+python interface to QubicStudio.  It is used to run experiments in the
+APC Millimetre Lab.  For example:
 
     >>> from qubicpack import qubicpack
     >>> go=qubicpack()
     >>> Vtes=go.get_iv_data()
+
 
 The above three lines will run the I-V curve measurements for all TES.
 Afterwards, you have all the data saved in the qubicpack object.  The

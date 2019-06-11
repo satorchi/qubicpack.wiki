@@ -27,6 +27,7 @@ some analysis, and extract data for use in your own scripts.  Choose a
 category on the right for more details.  In particular, look at:
 
 * [Data Plotting](Data-Plotting)
+* [Basic Information](Basic-Info)
 
 
 

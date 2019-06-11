@@ -10,7 +10,13 @@ QubicStudio data is saved in a number of FITS files grouped together in a direct
 
 
 ## QubicPack for APC Millimetre Lab
-Data from QUBIC lab measurements is in FITS format.  There is also the possibility to extract data to simple text column format (see iv2txt below).
+
+Data in the APC Millimetre Lab was saved in FITS files per ASIC (128 detectors).  This can be read with the following:
+
+    >>> from qubicpack import qubicpack as qp
+    >>> a = qp()
+    >>> a.read_fits('/path/to/fitsfile.fits')
+
 
 ### read_fits(filename)
 _filename_ is a string with the name of the file to be read.  The qubicpack object will then have the data in memory and can be used with [analysis routines](Data-Analysis) and the [plotting routines](Data-Plotting).

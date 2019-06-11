@@ -1,4 +1,15 @@
 # Read and write QUBIC data
+
+## QubicStudio data
+
+QubicStudio data is saved in a number of FITS files grouped together in a directory.  There is no need to look into the details of all the files that are saved.  In order to read all the data for particular dataset, it is sufficient to do the following:
+
+    >>> from qubicpack.qubicfp import qubicfp
+    >>> a = qubicfp()
+    >>> a.read_qubicstudio_dataset('/path/to/dataset/')
+
+
+## QubicPack for APC Millimetre Lab
 Data from QUBIC lab measurements is in FITS format.  There is also the possibility to extract data to simple text column format (see iv2txt below).
 
 ### read_fits(filename)

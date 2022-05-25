@@ -14,9 +14,10 @@ Once you have read a QubicStudio dataset, you have access to a number of simple 
     >>> a.endobs # the date at the end of the observation in UT.  This is a python datetime object
     >>> a.dataset_name # this is the name of the dataset.  It is the same as the directory name
     >>> a.temperature # this is the TES bath temperature in K
-    >>> a.timeline_array(asic=1) # this is the full array of science data for ASIC 1
+    >>> a.tod() # returns a tuple with the timeaxis and the full array of science data
     >>> a.calsource() # returns calsource modulation data
-    >>> a.azel_etc() # returns a dictionary with stuff as requested by JCH (az,el,calsource,scientific data)
+    >>> a.calsource_info() # returns a dictionary with the calsource parameters
+    
 
 Otherwise, you can find all housekeeping data in the hk dictionary.  Try, for example:
 
